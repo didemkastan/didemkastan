@@ -1,5 +1,5 @@
 # Merhaba, ben Didem Kaştan
-
+<img align="right" width="180" src="FOTOGRAF-LINKI" alt="Didem Kaştan">
 Telekom sektöründeki operasyonel uzmanlığımı; **otomasyon test süreçleri, veri analitiği ve yapay zekâ destekli çözüm geliştirme** yetkinlikleriyle birleştiren bir profesyonelim.
 
 L1-L2 operasyon süreçlerinde edindiğim deneyimi yalnızca sorunları çözmek için değil; sorunları kök nedenleriyle analiz ederek kalıcı biçimde azaltmak, süreçleri iyileştirmek ve operasyonel verimliliği artırmak için kullanıyorum.
