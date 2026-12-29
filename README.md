@@ -44,6 +44,12 @@ Program kapsamında aşağıdaki alanlarda yetkinliklerimi geliştirdim:
 
 ## Öne Çıkan Çalışmalarım
 
+### Siber Dayanıklılık Yatırım ve İyileştirme Planlayıcısı
+
+Güvenlik ihtiyaçlarını öncelik, bütçe ve iş planına dönüştüren bağımsız bir karar destek prototipi. Telekom, özel hastane ve e-ticaret için kurgusal örneklerle yöneticilerin karar vermesini kolaylaştırmayı amaçlıyor.
+
+[Projeyi ve örnek yönetim raporunu incele](siber-dayaniklilik-planlayicisi/README.md) · [English](siber-dayaniklilik-planlayicisi/README.en.md)
+
 ### Telco Churn Analytics
 
 Telekom sektöründe müşteri kaybını anlamaya yönelik hazırlanmış veri analitiği ve makine öğrenmesi çalışmasıdır.
