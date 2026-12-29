@@ -48,7 +48,7 @@ Program kapsamında aşağıdaki alanlarda yetkinliklerimi geliştirdim:
 
 Güvenlik ihtiyaçlarını öncelik, bütçe ve iş planına dönüştüren bağımsız bir karar destek prototipi. Telekom, özel hastane ve e-ticaret için kurgusal örneklerle yöneticilerin karar vermesini kolaylaştırmayı amaçlıyor.
 
-[Projeyi ve örnek yönetim raporunu incele](siber-dayaniklilik-planlayicisi/README.md) · [English](siber-dayaniklilik-planlayicisi/README.en.md)
+[Projeyi ve örnek yönetim raporunu incele](https://github.com/didemkastan/siber-dayaniklilik-planlayicisi) · [English](https://github.com/didemkastan/siber-dayaniklilik-planlayicisi/blob/main/README.en.md)
 
 ### Telco Churn Analytics
 
